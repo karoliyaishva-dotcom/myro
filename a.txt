@@ -1,0 +1,70 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Class Timetable</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<style>
+.time-table .col {
+border: 1px solid #dee2e6;
+padding: 15px;
+text-align: center;
+}
+.heading {
+background-color: #0d6efd;
+color: white;
+font-weight: bold;
+}
+.day {
+background-color: #f8f9fa;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="container my-4 time-table">
+<h2 class="text-center mb-4">Class Time Table</h2>
+<div class="row heading">
+<div class="col">Day / Time</div>
+<div class="col">9:00 - 10:00</div>
+<div class="col">10:00 - 11:00</div>
+<div class="col">11:00 - 12:00</div>
+<div class="col">12:00 - 1:00</div>
+</div>
+<div class="row">
+<div class="col day">Monday</div>
+<div class="col">Math</div>
+<div class="col">Physics</div>
+<div class="col">Chemistry</div>
+<div class="col">English</div>
+</div>
+<div class="row">
+<div class="col day">Tuesday</div>
+<div class="col">Biology</div>
+<div class="col">Math</div>
+<div class="col">Computer</div>
+<div class="col">Sports</div>
+</div>
+<div class="row">
+<div class="col day">Wednesday</div>
+<div class="col">Physics</div>
+<div class="col">Chemistry</div>
+<div class="col">Math</div>
+<div class="col">Library</div>
+</div>
+<div class="row">
+<div class="col day">Thursday</div>
+<div class="col">Computer</div>
+<div class="col">English</div>
+<div class="col">Biology</div>
+<div class="col">Math</div>
+</div>
+<div class="row">
+<div class="col day">Friday</div>
+<div class="col">Math</div>
+<div class="col">Physics</div>
+<div class="col">Chemistry</div>
+<div class="col">Seminar</div>
+</div>
+</div>
+</body>
+</html>
